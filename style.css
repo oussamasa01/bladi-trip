@@ -1,4 +1,4 @@
-/* Variables CSS pour couleurs, polices et espacements */
+/* var css dyal l colors o font */
 :root {
   --color-primary: #0ea5a4;
   --color-secondary: #0f172a;
@@ -44,7 +44,7 @@ body {
   padding: var(--padding-mobile);
 }
 
-/* Typographie */
+/* title */
 h1,
 h2,
 h3 {
@@ -71,7 +71,7 @@ li {
   margin-bottom: 0.5rem;
 }
 
-/* Boutons */
+/* btn */
 .btn-main {
   display: inline-block;
   padding: 0.75rem 1.5rem;
@@ -92,16 +92,12 @@ li {
   background-color: var(--color-secondary);
 }
 
-/* .btn-secondary {
-  background-color: var(--color-accent);
-  color: white;
-} */
 
 .btn-secondary:hover {
   background-color: var(--color-secondary);
 }
 
-/* Section Header */
+/* lheader */
 .header {
   background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
   color: white;
@@ -123,7 +119,7 @@ li {
   font-size: 1.1rem;
 }
 
-/* Toggle mode sombre */
+/* mode lil */
 .dark-switch {
   display: block;
   margin-top: 1rem;
@@ -135,7 +131,7 @@ li {
   display: none;
 }
 
-/* Section Destinations */
+/* destination */
 .section-dest {
   padding: 2rem 0;
 }
@@ -208,7 +204,7 @@ li {
   left: 0;
 }
 
-/* Section Galerie */
+/* gallery styl */
 .section-gallery {
   padding: 2rem 0;
   background-color: var(--color-bg);
@@ -229,7 +225,7 @@ li {
   box-shadow: 0 2px 4px var(--color-shadow);
 }
 
-/* Section Contact */
+/* sttyle dyal contact */
 .section-contact {
   padding: 2rem 0;
   background-color: var(--color-secondary);
